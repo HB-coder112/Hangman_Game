@@ -38,7 +38,7 @@ The `chcp 65001` command helps the console display emojis. Some older consoles m
 * Functions and pass by reference
 * Loops and conditional statements
 
-## ⚠️ Known Limitations
+## Some Limitations 😒
 
 * Backspace does not work while entering the secret word.
 * An empty secret word is accepted.
